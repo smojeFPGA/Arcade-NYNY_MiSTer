@@ -12,6 +12,7 @@ module nyny_sound(
 	output reg               answer_wr,
 	input              [7:0] pia_b,       // PIA2 port B: [7] CPU2 IRQ (active low), [6:5] data
 	input              [7:0] sw1, sw2, sw3,
+	input                    music_low,   // 0: MAME balance, 1: quieter AY3
 	// ROM download
 	input             [14:0] dl_addr,
 	input              [7:0] dl_data,
@@ -118,7 +119,7 @@ wire [7:0] dac    = dac_en ? (pb1_oe ? pb1 : 8'hFF) : 8'h80;
 
 // Balance measured against MAME (AY1 / AY2 0.25, AY3 0.1, DAC 0.25); the output stage doubles it
 reg [15:0] mix;
-always @(posedge clk) mix <= {3'd0, snd1, 3'd0} + {3'd0, snd2, 3'd0} + ({6'd0, snd3} * 16'd3) + ({8'd0, dac} * 16'd29);
+always @(posedge clk) mix <= {3'd0, snd1, 3'd0} + {3'd0, snd2, 3'd0} + (music_low == 0 ? ({6'd0, snd3} * 16'd3) : ({6'd0, snd3} * 16'd2)) + ({8'd0, dac} * 16'd29);
 
 // DC removal, tau = 2^16 / 1 MHz = 65 ms (2.4 Hz)
 reg         [31:0] dc;

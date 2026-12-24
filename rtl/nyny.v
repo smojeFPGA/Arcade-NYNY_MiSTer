@@ -10,6 +10,7 @@ module nyny(
 	input          [7:0] in0,           // {-, start2, start1, fire2, fire1, test, service, coin}
 	input          [7:0] in1,           // {----, right1, left1, left2, right2}
 	input                crosshatch,
+	input                music_low,     // OSD option: quieter music (AY3)
 	input          [7:0] sw1, sw2, sw3,
 
 	// ROM download: main 0000-37FF, audio 1 3800-4FFF, audio 2 5000-57FF
@@ -154,7 +155,7 @@ nyny_video u_video(
 nyny_sound u_sound(
 	.clk(clk), .rst(rst), .cen4(cen4), .cen1(cen1),
 	.cmd1(dout), .cmd1_wr(we & snd_cs), .answer(answer), .answer_wr(answer_wr), .pia_b(p2b),
-	.sw1(sw1), .sw2(sw2), .sw3(sw3),
+	.sw1(sw1), .sw2(sw2), .sw3(sw3), .music_low(music_low),
 	.dl_addr(dl_addr), .dl_data(dl_data), .dl_wr(dl_wr), .audio(audio)
 );
 endmodule

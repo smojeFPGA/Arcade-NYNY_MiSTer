@@ -39,6 +39,10 @@ The screen stays black for about four seconds at power-up while the board runs i
 
 In Cocktail mode player 2 uses the second gamepad (keyboard: D, G, A).
 
+## Options
+
+- **Music volume** (Normal / Low): lowers the music only; effects and voices are unchanged. Default: Normal.
+
 ## Hardware
 
 - 6809 main CPU, two 6802 sound CPUs, three AY-3-8910 and an 8-bit DAC

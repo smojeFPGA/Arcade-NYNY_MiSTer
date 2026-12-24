@@ -40,6 +40,10 @@ Las ROMs no se incluyen en este proyecto.
 
 En modo Cocktail el jugador 2 usa el segundo mando (teclado: D, G, A).
 
+## Opciones
+
+- **Music volume** (Normal / Low): baja solo la música; los efectos y las voces no cambian. Por defecto: Normal.
+
 ## Estructura
 
 - `Arcade-NYNY.sv`: integración con MiSTer (OSD, mandos, rotación, NVRAM)

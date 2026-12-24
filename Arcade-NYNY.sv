@@ -45,6 +45,7 @@ localparam CONF_STR = {
 	"-;",
 	"O[8],Pause when OSD is open,Off,On;",
 	"O[9],Autosave NVRAM,Off,On;",
+	"O[11],Music volume,Normal,Low;",
 	"T[10],Crosshatch test;",
 	"-;",
 	"R[0],Reset;",
@@ -201,6 +202,7 @@ nyny nyny
 	.in0(in0),
 	.in1(in1),
 	.crosshatch(k_cross | status[10]),
+	.music_low(status[11]),
 	.sw1(sw[0]), .sw2(sw[1]), .sw3(sw[2]),
 
 	.dl_addr(ioctl_addr[14:0]),

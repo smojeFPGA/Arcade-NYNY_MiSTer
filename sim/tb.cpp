@@ -17,6 +17,7 @@ int main(int argc,char**argv){
   auto tick=[&]{t->clk=0;t->eval();t->clk=1;t->eval();};
   t->sw1=0x83;t->sw2=0xC3;t->sw3=0;
   if(const char*e=getenv("SW3"))t->sw3=strtol(e,0,16);
+  t->music_low=getenv("MUSIC_LOW")!=nullptr;
   t->rst=1; FILE*f=fopen(argv[1],"rb"); if(!f)return 1; int c,ad=0;
   while((c=fgetc(f))!=EOF){t->dl_addr=ad++;t->dl_data=c;t->dl_wr=1;tick();} t->dl_wr=0; fclose(f);
   for(int i=0;i<100;i++)tick();
