@@ -10,6 +10,14 @@ Core de la placa de Sigma Enterprises que comparten:
 | New York! New York! (Gottlieb) | `nynyg` | `nynyg.zip` + `nyny.zip` |
 | Waga Seishun no Arcadia (1982) | `warcadia` | `warcadia.zip` + `nyny.zip` |
 
+## Capturas
+
+| New York! New York! | Waga Seishun no Arcadia |
+|---|---|
+| <img src="docs/nyny_title.png" width="224" alt="New York! New York!"> <img src="docs/nyny_game.png" width="224" alt="New York! New York!"> | <img src="docs/warcadia_title.png" width="224" alt="Waga Seishun no Arcadia"> <img src="docs/warcadia_game.png" width="224" alt="Waga Seishun no Arcadia"> |
+
+Generadas por este core en simulación.
+
 ## Estado
 
 Probado en una MiSTer real por HDMI con los tres sets (`nyny`, `nynyg` y `warcadia`). Sin probar: salida CRT.

@@ -113,8 +113,8 @@ always @(posedge clk) if(ce_pix) begin
 	hsync  <= hs_s;
 end
 
-// The games program R7 = 27 with 28 rows displayed, so the raw VSYNC starts
-// inside the picture (line 216 of 224). Move it 16 lines down, never earlier
+// The games end up with R7 = 26 and 28 rows displayed, so the raw VSYNC starts
+// inside the picture (line 208 of 224). Move it 16 lines down, never earlier
 // than the first blanked line, and make it 4 lines long.
 reg       vs_l, hb_l;
 reg [4:0] vsd;                   // lines left before the pulse
