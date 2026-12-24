@@ -1,0 +1,44 @@
+<misterromdescription>
+    <name>New York! New York! (Gottlieb)</name>
+    <setname>nynyg</setname>
+    <parent>nyny</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NYNY</rbf>
+    <year>1980</year>
+    <manufacturer>Sigma Enterprises Inc. (Gottlieb license)</manufacturer>
+    <category>Shooter</category>
+    <rotation>vertical (ccw)</rotation>
+    <players>2 (alternating)</players>
+    <joystick>2-way horizontal</joystick>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,Coin,Start 1P,Start 2P,Pause,Service Coin,Test" default="A,Select,Start,R,L"/>
+    <switches default="83,C3,00">
+        <dip name="UFO bombs (screens 3+)" bits="0,1" ids="6,3,12,9"/>
+        <dip name="UFO bombs (screens 1-2)" bits="2" ids="9,6"/>
+        <dip name="Voice volume" bits="7" ids="Low,High"/>
+        <dip name="Coinage" bits="8,9" ids="Free Play,1C 2P,2C 1P,1C 1P"/>
+        <dip name="Bonus game" bits="11,12" ids="10000,15000,5000,None"/>
+        <dip name="Bonus life" bits="14" ids="3000,5000"/>
+        <dip name="Bonus life awarded" bits="15" ids="No,Yes"/>
+        <dip name="Flip screen" bits="16" ids="Off,On"/>
+        <dip name="Cabinet" bits="17" ids="Upright,Cocktail"/>
+        <dip name="V position" bits="18,20" ids="0,+1,+2,+3,0 (alt),-3,-2,-1"/>
+        <dip name="H position" bits="21,23" ids="0,+3,+2,+1,0 (alt),-3,-2,-1"/>
+    </switches>
+    <!-- main 6809 (14K), sound 6802 #1 (6K), sound 6802 #2 (2K) -->
+    <rom index="0" zip="nynyg.zip|nyny.zip" md5="none">
+        <part name="gny1.cpu" crc="fb5b8f17"/>
+        <part name="gny2.cpu" crc="d248dd93"/>
+        <part name="gny3.cpu" crc="223a9d09"/>
+        <part name="gny4.cpu" crc="7964ec1f"/>
+        <part name="gny5.cpu" crc="4799dcfc"/>
+        <part name="gny6.cpu" crc="4839d4d2"/>
+        <part name="gny7.cpu" crc="b7564c5b"/>
+        <part name="gny8.cpu" crc="e0bf7d00"/>
+        <part name="gny9.cpu" crc="639bc81a"/>
+        <part name="gny10.cpu" crc="73764021"/>
+        <part name="nyny11.snd" crc="650450fc"/>
+    </rom>
+    <rom index="4"></rom>
+    <nvram index="4" size="256"/>
+</misterromdescription>

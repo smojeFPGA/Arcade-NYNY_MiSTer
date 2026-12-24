@@ -1,0 +1,44 @@
+<misterromdescription>
+    <name>New York! New York!</name>
+    <setname>nyny</setname>
+    <parent>nyny</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NYNY</rbf>
+    <year>1980</year>
+    <manufacturer>Sigma Enterprises Inc.</manufacturer>
+    <category>Shooter</category>
+    <rotation>vertical (ccw)</rotation>
+    <players>2 (alternating)</players>
+    <joystick>2-way horizontal</joystick>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,Coin,Start 1P,Start 2P,Pause,Service Coin,Test" default="A,Select,Start,R,L"/>
+    <switches default="83,C3,00">
+        <dip name="UFO bombs (screens 3+)" bits="0,1" ids="6,3,12,9"/>
+        <dip name="UFO bombs (screens 1-2)" bits="2" ids="9,6"/>
+        <dip name="Voice volume" bits="7" ids="Low,High"/>
+        <dip name="Coinage" bits="8,9" ids="Free Play,1C 2P,2C 1P,1C 1P"/>
+        <dip name="Bonus game" bits="11,12" ids="10000,15000,5000,None"/>
+        <dip name="Bonus life" bits="14" ids="3000,5000"/>
+        <dip name="Bonus life awarded" bits="15" ids="No,Yes"/>
+        <dip name="Flip screen" bits="16" ids="Off,On"/>
+        <dip name="Cabinet" bits="17" ids="Upright,Cocktail"/>
+        <dip name="V position" bits="18,20" ids="0,+1,+2,+3,0 (alt),-3,-2,-1"/>
+        <dip name="H position" bits="21,23" ids="0,+3,+2,+1,0 (alt),-3,-2,-1"/>
+    </switches>
+    <!-- main 6809 (14K), sound 6802 #1 (6K), sound 6802 #2 (2K) -->
+    <rom index="0" zip="nyny.zip" md5="none">
+        <part name="nyny01s.100" crc="a2b76eca"/>
+        <part name="nyny02s.099" crc="ef2d4dae"/>
+        <part name="nyny03s.098" crc="2734c229"/>
+        <part name="nyny04s.097" crc="bd94087f"/>
+        <part name="nyny05s.096" crc="248b22c4"/>
+        <part name="nyny06s.095" crc="8c073052"/>
+        <part name="nyny07s.094" crc="d49d7429"/>
+        <part name="nyny08.093" crc="19ddb6c3"/>
+        <part name="nyny09.092" crc="a359c6f1"/>
+        <part name="nyny10.091" crc="a72a70fa"/>
+        <part name="nyny11.snd" crc="650450fc"/>
+    </rom>
+    <rom index="4"></rom>
+    <nvram index="4" size="256"/>
+</misterromdescription>
